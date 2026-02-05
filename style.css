@@ -1,0 +1,33 @@
+body {
+    background: #f8f9fa;
+}
+#budget-summary {
+    font-size: 1.1rem;
+}
+#list-summary {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+}
+#list-summary .spent {
+    color: #dc3545;
+    background: #ffe5e9;
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin: 0 8px;
+    display: inline-block;
+}
+#list-summary .remaining {
+    color: #198754;
+    background: #e6f4ea;
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin: 0 8px;
+    display: inline-block;
+}
+#warning-alert {
+    font-weight: bold;
+}
+#month-filter button {
+    margin-right: 5px;
+}
